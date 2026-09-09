@@ -1,0 +1,19 @@
+# This is a readme text file detailing steps that I took to excute the instructions in README.md
+# This was done as a project under the CDE Cohort 3 end of track assignment
+
+# Tools and Resources used
+1. CDE learning resources
+2. Generative AI
+3. Youtube videos.
+4. Cheatsheets
+
+# Steps taken.
+1. I forked the CDE assignment repo on Git
+2. The forked repo was then cloned to my local
+3. I then proceeded to branch out of the main on local
+4. The I added the scripts and directories needed to conclude the task
+5. When I was done I committed my work, branched out merged and the  committed to cloud repo.
+
+# The scripts added
+1. cde_etl_script.sh (for the full etl process)
+2. cde_move_files.sh (to move files between directories)

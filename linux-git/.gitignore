@@ -1,0 +1,18 @@
+# Ignore all raw data downloads
+raw/
+
+# Ignore all intermediate data transformations
+Transformed/
+
+# Ignore final gold data outputs
+Gold/
+
+# Ignore all files in all_in_one and json_and_CSV
+all_in_one/
+json_and_CSV
+
+
+# Ignore any system-specific or environment configuration files
+.env
+.DS_Store
+*.log
