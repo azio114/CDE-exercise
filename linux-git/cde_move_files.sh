@@ -4,8 +4,16 @@
 # DESCRIPTION: Automates organization of loose CSV and JSON assets
 # ==============================================================================
 
-SOURCE_FOLDER="all_in_one"
-TARGET_FOLDER="json_and_CSV"
+# This is modelled in a way to allow portatbility
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+SOURCE_FOLDER="$SCRIPT_DIR/all_in_one"
+TARGET_FOLDER="$SCRIPT_DIR/json_and_CSV"
+
+
+
+I commented this out on my first edit after commiting to remote
+# SOURCE_FOLDER="all_in_one"
+# TARGET_FOLDER="json_and_CSV"
 
 echo "[INFO] Commencing file organization sequence..."
 
