@@ -1,0 +1,29 @@
+[0m16:02:43.044505 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f53e9aa71d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f53e93dbe00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f53e964b020>]}
+
+
+============================== 16:02:43.384308 | bb926a75-c919-4a23-9bcb-12be69baba74 ==============================
+[0m16:02:43.384308 [info ] [MainThread]: Running with dbt=1.12.3
+[0m16:02:43.387268 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'no_print': 'None', 'profiles_dir': '/home/gencds27/.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init cdc_marketing --skip-profile-setup', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'printer_width': '80', 'target_path': 'None', 'log_cache_events': 'False', 'quiet': 'False', 'version_check': 'True', 'write_json': 'True', 'empty': 'None', 'maximum_seed_size_mib': '1', 'warn_error': 'None', 'use_colors': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False'}
+[0m16:02:44.894585 [info ] [MainThread]: Creating dbt configuration folder at /home/gencds27/.dbt
+[0m16:02:44.997682 [debug] [MainThread]: Starter project path: /mnt/c/Users/gencd/Desktop/CDE-exercise/cdc_marketing/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m16:02:45.552000 [info ] [MainThread]: Your new dbt project "cdc_marketing" was created!
+Initialized new project in /mnt/c/Users/gencd/Desktop/CDE-exercise/cdc_marketing/cdc_marketing/cdc_marketing
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:02:45.556179 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 2.606298, "process_in_blocks": "19768", "process_kernel_time": 2.883382, "process_mem_max_rss": "132420", "process_out_blocks": "0", "process_user_time": 7.11511}
+[0m16:02:45.557866 [debug] [MainThread]: Command `dbt init` succeeded at 16:02:45.557633 after 2.61 seconds
+[0m16:02:45.559174 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f53e987b080>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f53e92885f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f53e964b140>]}
+[0m16:02:45.560619 [debug] [MainThread]: Flushing usage events
+[0m16:02:47.176911 [debug] [MainThread]: An error was encountered while trying to flush usage events
